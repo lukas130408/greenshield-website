@@ -49,3 +49,30 @@ serve.ps1             Kleiner Webserver zum lokalen Ansehen
 
 Interne Dateien (diese README, CLAUDE.md, DOMAIN-UMZUG.md, serve.ps1) werden über `_config.yml`
 von der Veröffentlichung ausgenommen.
+
+## Wartungsnotizen
+(Früher als Kommentare in den Seiten – dort waren sie im Quelltext öffentlich lesbar.)
+
+- Startseite: Werdegänge: sobald vorhanden, pro Person unter dem Kopf einen <details class="bio"> mit <summary>Read biography</summary> einfügen.
+
+- Startseite: LinkedIn-Link fehlt noch
+
+- Datenschutzerklärung:
+    Entwurf, erstellt auf Basis dessen, was die Webseite technisch tatsächlich macht.
+    Vor dem Domain-Umzug rechtlich prüfen lassen (Anwalt / WKO-Datenschutz-Service).
+    Besonders prüfen:
+  - Ob mit GitHub, Web3Forms und Zone.eu ein Auftragsverarbeitungsvertrag (AVV/DPA) nötig ist bzw. besteht.
+    Web3Forms: DPA unter https://web3forms.com/dpa – gilt laut Text automatisch durch die Nutzung des Dienstes
+    (Stand 13.07.2026); wer einen unterschriebenen Vertrag braucht: support@web3forms.com.
+  - Übermittlung außerhalb der EU: GitHub (USA, Data Privacy Framework), Web3Forms (Indien/USA, Standardvertragsklauseln).
+  - Web3Forms speichert Einsendungen 3 Jahre (DPA Abschnitt 8, Stand 13.07.2026). Ob man sie im kostenlosen
+    Tarif selbst früher löschen kann, ist nicht geprüft.
+  - Aufbewahrungsfristen für Anfragen (z. B. steuer-/unternehmensrechtliche Fristen).
+    Wenn auf der Webseite etwas Neues dazukommt (Analyse-Tool, eingebettete Videos, Cookies,
+    Google Maps usw.), muss dieser Text ergänzt werden.
+
+- Kontaktformular: Kontaktformular über Web3Forms (https://web3forms.com). Der Access Key unten leitet die Nachrichten an office@greenshield.company weiter. Er darf öffentlich im HTML stehen (so ist Web3Forms gedacht).
+
+- Startseite: Die ausgeblendeten Abschnitte „Track record“ und „Insights“ liegen in `_entwuerfe/startseite-ausgeblendet.html` (nicht öffentlich).
+
+- Impressum: „Business Purpose“ (Unternehmensgegenstand, § 25 MedienG) ist vorläufig mit der Formulierung der Webseite befüllt (10.12.2026). Mit dem Wortlaut aus Firmenbuch/Gewerbeschein abgleichen. Offen: ob laut § 5 ECG Kammer/Aufsichtsbehörde anzugeben sind.

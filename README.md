@@ -20,7 +20,8 @@ Eine einfache statische Webseite aus HTML, CSS und etwas JavaScript, ohne WordPr
   SPF (`v=spf1 include:spf.protection.outlook.com include:_spf.zone.eu -all`), CNAME `autodiscover` → `autodiscover.outlook.com`,
   DKIM-CNAMEs `selector1._domainkey` / `selector2._domainkey` → `…greenshieldone.k-v1.dkim.mail.microsoft`,
   TXT `MS=ms29130794` (Microsoft-Bestätigung), DMARC `_dmarc`
-- Überbleibsel von Zone-Mail (harmlos, kann weg): TXT `zone._domainkey`. `autoconfig` wurde am 12.12.2026 entfernt.
+- Überbleibsel von Zone-Mail am 12.12.2026 entfernt: CNAME `autoconfig` (DNS-Liste) und TXT `zone._domainkey`
+  (bei Zone unter Webhosting → E-Mail → „DKIM / SPF / DMARC“ deaktiviert). SPF/DMARC dort **nicht** deaktivieren.
 - TXT `_github-pages-challenge-lukas130408` – Bestätigung bei GitHub
 - TXT `google-site-verification=…` – Bestätigung bei Google
 
